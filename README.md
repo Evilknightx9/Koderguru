@@ -113,6 +113,10 @@
   <img src="./github-dashboard.svg" alt="GitHub Stats & Analytics" />
 </p>
 
+<p align="center">
+  <img src="./trophies.svg" width="100%" alt="GitHub Trophies" />
+</p>
+
 <br>
 
 <p align="center">
