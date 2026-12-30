@@ -211,6 +211,6 @@ def draw(scores, languages):
 if __name__ == "__main__":
     token = os.environ.get("TROPHY_TOKEN")
     if not token:
-        sys.exit("TROPHY_TOKEN is not set (repository Settings > Secrets > Actions).")
+        sys.exit("TROPHY_TOKEN is not set. Run: TROPHY_TOKEN=$(gh auth token) python3 scripts/generate_trophies.py")
     OUT.write_text(draw(*load(token)))
     print(f"Wrote {OUT.name}")
